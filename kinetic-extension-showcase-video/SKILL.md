@@ -25,6 +25,7 @@ Default showcase palette (**Flame Orange × Electric Violet Editorial**):
 - **Warm Bone (`#F1ECE0`)**, **Deep Ink (`#0C0C0B`)**, **Flame Orange (`#FF4A1C`)**, **Electric Violet (`#7C3AED`)**.
 - Authentic UI status pills (e.g., settled `HardFinal` green badges inside the recorded app) remain untouched inside `.view`, while all graphic plates, shadows, badges, and headlines stay strictly non-green.
 - Bundle local `.woff2` fonts in `assets/fonts/`: `Archivo` (`wght 900`, `wdth 125`), `Instrument Serif` Italic, and `DM Mono` `500`, layered with a subtle `grain.png` overlay and corner registration crosshairs (`.reg`).
+- **Display Punctuation Rule:** Never place trailing periods (`.`) on short display words, stacked headlines, or short sentences (e.g. `SETTLED` / `LIVE`, never `SETTLED.` / `LIVE.`). Numeric index markers (`01.`, `02.`, `03.`, `1.`, `2.`, `3.`) may keep periods.
 
 ## 3. Exact Viewport-to-Plate Fit (Zero Cropped UI)
 

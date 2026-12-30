@@ -39,6 +39,7 @@ A post-ready MP4 (plus an editable HyperFrames project) that shows a real, worki
 - **Low blink.** Keep flashes, pulses and rapid indicator blinks to a minimum; each beat should read calmly.
 - **Pure clean stage.** A flat background (pure white or a single dark tone) with only a soft shadow under the app window beats a busy grid or glow.
 - **Exact branding.** Use the product's real name and tagline, verified against the app's source, not memory.
+- **No trailing periods on display text.** Never put trailing periods (`.`) on short display words, stacked headlines, or short sentences (e.g. `SETTLED` / `LIVE`, never `SETTLED.` / `LIVE.`). Numeric index markers (`01.`, `02.`, `1.`, `2.`) may keep periods.
 - **Hide secrets.** Blur recovery phrases, keys and unlock screens; scan frames before delivery.
 
 ## Verification checklist
