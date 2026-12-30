@@ -19,6 +19,11 @@ Pair this orchestrator skill with [`kinetic-launch-video-studio-skill`](https://
 - **Color Vibes:** Flame Orange Poster (`#FF4A1C`), Electric Cobalt (`#1D5BFF`), Pure Emerald (`#00D65B` / `#9DFF4A`), Mixed Duotone, or Product-Adaptive.
 - **Templates:** Calm `1.00x` walkthroughs, Poster Split live execution scenes, Full-Bleed UI + Bottom Telemetry Band (`height: calc(100% - bandHeight)`), and `5.6s` `50–100` TX Rapid-Fire Proof Cascades (`0` black frames).
 
+## Included Extension Showcase Skill & Example
+
+- [`kinetic-extension-showcase-video/SKILL.md`](kinetic-extension-showcase-video/SKILL.md) & [`references/extension-showcase-blueprint.md`](kinetic-extension-showcase-video/references/extension-showcase-blueprint.md): Full `129 BPM` HyperFrames + GSAP blueprint for showcasing every browser extension / multi-surface app feature live on-chain (Popup, Side Panel, Account Switcher, Receive, Send, Swap, centered dApp Approval windows, Activity, and Lock) in a non-green Flame Orange × Electric Violet editorial palette with zero cropped UI (`object-fit: contain`) and dual Critic + Frame-Fit QA.
+- **Example Output:** [`examples/haw-wallet-011-showcase.mp4`](examples/haw-wallet-011-showcase.mp4) (`1920x1080`, `30 fps`, `46.50s`, live Chain 3 `HardFinal` proofs).
+
 ## How to use it
 
 The skill is a single `SKILL.md` file with YAML frontmatter (`name`, `description`, optional `example-prompt`) followed by Markdown instructions.
